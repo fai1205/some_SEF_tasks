@@ -1,0 +1,130 @@
+body {
+    background-color: rgba(245, 245, 234, 0.611);
+}
+h1 {
+    text-align: center;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+.div0 {
+    border-radius: 10px;
+    border: 1px solid gray;
+    width: 280px;
+    height: 100px;
+    margin: auto;
+}
+.line {
+    width: 160px;
+    height: 1px;
+    background-color: rgb(69, 68, 68);
+    margin: auto;
+}
+.div1 {
+    margin-left: 200px;
+}
+.div2 {
+    margin: 0px 70px;
+}
+
+.div3, .div2, .div1 {
+    float: left;
+    width: 300px;
+    height: 250px;
+}
+.parent {
+    margin-top: 70px;
+    text-align: center;
+}
+
+.image1, .image2, .image3{
+    float: left;
+    background-size: cover;
+    width: 300px;
+    height: 300px;
+}
+.image1-2, .image2-2, .image3-2 {
+    background-size: cover;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background-position: center;
+    margin: auto
+}
+.image1 {
+    background-image: url(../images/pic3-2.jpg);
+}
+.image2 {
+    background-image: url(../images/pic2.jpg);
+}
+.image3 {
+    background-image: url(../images/pic1-2.jpg);
+}
+.image1-2 {
+    background-image: url(../images/pic3.jpg);
+}
+.image2-2 {
+    background-image: url(../images/2-2.jpg);
+}
+.image3-2 {
+    background-image: url(../images/pic1.jpg);
+}
+
+.title1, .title2, .title3 {
+    text-decoration: underline;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+    font-weight: 400;
+}
+
+.btn {
+    width: 100px;
+    height: 30px;
+    background-color:rgb(252, 248, 223);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.btn:hover {
+    background-color: lightcyan;
+}
+
+.p1, .p2, .p3 {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.parent2 {
+    overflow: auto;
+    background-image: url(../images/main.jpg);
+    background-position: center;
+    background-size: cover;    
+    border-radius: 10px;
+    width: 1400px;
+    height: 600px;
+    margin: auto;
+    margin-top: 500px;
+    background-attachment: fixed;
+}
+
+.div4, .div5, .div6 {
+    float: left;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-position: center;
+    background-size:cover;
+    margin-top: 100px;
+} 
+.div4 {
+    margin-left: 200px;
+    background-image: url(../images/pic3-2.jpg);
+}
+.div5 {
+    background-image: url(../images/pic2.jpg);
+    margin-left: 70px;
+    margin-right: 70px;
+}
+.div6 {
+    background-image: url(../images/pic1-2.jpg);
+}
+
+.div7 {
+    text-align: center;
+}
